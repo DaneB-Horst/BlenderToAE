@@ -116,6 +116,7 @@ Please refer to the original Blender exporter repository for its licensing infor
 ## Credits
 
 - Original Blender After Effects exporter: Bartek Skorupa and contributors.
+- https://projects.blender.org/lfs/io_export_after_effects
 - After Effects ScriptUI panel and import filtering: Created as a companion workflow tool.
 
 ## Future Improvements
