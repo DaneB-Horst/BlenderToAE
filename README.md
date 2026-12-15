@@ -27,6 +27,7 @@ This panel simplifies the Blender-to-After Effects workflow by allowing you to l
 - Adobe After Effects
 - Blender
 - Blender After Effects JSX Exporter
+- https://extensions.blender.org/add-ons/io-export-after-effects/
 
 ## Installation
 
